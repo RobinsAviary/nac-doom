@@ -73,6 +73,8 @@ static int dsda_ComplvlStrToNum(const char* data, size_t length) {
     return 11;
   else if (length == 5 && !strncasecmp("mbf21", data, 5))
     return 21;
+  else if (length == 5 && !strncasecmp("nac26", data, 5))
+    return 22;
   return -1;
 }
 
